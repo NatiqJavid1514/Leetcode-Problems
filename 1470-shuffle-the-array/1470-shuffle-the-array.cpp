@@ -1,22 +1,16 @@
 class Solution {
 public:
     vector<int> shuffle(vector<int>& nums, int n) {
-
-        vector <int> nums2;
-        auto it=nums.begin();
-        auto it2=nums.begin()+n;
-        while(it2!=nums.end()){
-            nums2.push_back(*it);
-            nums2.push_back(*it2);
-            it++;
-            it2++;
+        vector <int> ans;
+        int left=0;
+        int mid= nums.size()/2;
+        while(mid<=nums.size()-1){
+            ans.push_back(nums[left]);
+            ans.push_back(nums[mid]);
+            mid++;
+            left++;
         }
-        return nums2;
-        
-
-
-        
-
+        return ans;
         
     }
 };
