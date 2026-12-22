@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/NatiqJavid1514/Leetcode-Problems/tree/master/0560-subarray-sum-equals-k) |
 | [0682-baseball-game](https://github.com/NatiqJavid1514/Leetcode-Problems/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/NatiqJavid1514/Leetcode-Problems/tree/master/0704-binary-search) |
+| [0735-asteroid-collision](https://github.com/NatiqJavid1514/Leetcode-Problems/tree/master/0735-asteroid-collision) |
 | [0875-koko-eating-bananas](https://github.com/NatiqJavid1514/Leetcode-Problems/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/NatiqJavid1514/Leetcode-Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/NatiqJavid1514/Leetcode-Problems/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/NatiqJavid1514/Leetcode-Problems/tree/master/0054-spiral-matrix) |
 | [0682-baseball-game](https://github.com/NatiqJavid1514/Leetcode-Problems/tree/master/0682-baseball-game) |
+| [0735-asteroid-collision](https://github.com/NatiqJavid1514/Leetcode-Problems/tree/master/0735-asteroid-collision) |
 | [1929-concatenation-of-array](https://github.com/NatiqJavid1514/Leetcode-Problems/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/NatiqJavid1514/Leetcode-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Binary Search
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/NatiqJavid1514/Leetcode-Problems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/NatiqJavid1514/Leetcode-Problems/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/NatiqJavid1514/Leetcode-Problems/tree/master/0682-baseball-game) |
+| [0735-asteroid-collision](https://github.com/NatiqJavid1514/Leetcode-Problems/tree/master/0735-asteroid-collision) |
 ## Bit Manipulation
 |  |
 | ------- |
